@@ -40,6 +40,7 @@ Har bir darsda koreysça va özbekça audio bilan dialog bor.
 15. [Xarid (2): Insadong]({% post_url 2026-11-26-koreys-tili-2-15-xarid-2-insadong %})
 16. [Poçtada]({% post_url 2026-11-27-koreys-tili-2-16-poçtada %})
 17. [Sayohat (1)]({% post_url 2026-11-27-koreys-tili-2-17-sayohat-1 %})
+18. [Sayohat (2)]({% post_url 2026-11-27-koreys-tili-2-18-sayohat-2 %})
 
 > Darslar mavzulari [KBS WORLD Learn Korean](https://world.kbs.co.kr/learn_korean/lessons/e_index.htm) kursi asosida tanlandi. Koreys sözlarining lotin yozuvidagi öqilişi rasmiy [Koreys tilini romanizatsiya qiliş qoidalari](https://www.korean.go.kr/front_eng/roman/roman_01.do) (Revised Romanization) böyiça berilgan.
 {: .prompt-info }
