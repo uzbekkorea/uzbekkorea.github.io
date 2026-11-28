@@ -1,5 +1,5 @@
 ---
-title: Sayt Haqida
+title: Sayt haqida
 icon: fas fa-info-circle
 order: 6
 ---

@@ -1,5 +1,5 @@
 ---
-title: Koreysça Örganamiz
+title: Koreysça örganamiz
 icon: fas fa-language
 order: 4
 ---

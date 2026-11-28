@@ -1,6 +1,6 @@
 ---
 layout: tags
-title: Kalit Sözlar
+title: Kalit sözlar
 icon: fas fa-tag
 order: 2
 ---
