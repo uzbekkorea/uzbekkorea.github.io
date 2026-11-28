@@ -42,6 +42,7 @@ Har bir darsda koreysça va özbekça audio bilan dialog bor.
 17. [Sayohat (1)]({% post_url 2026-11-27-koreys-tili-2-17-sayohat-1 %})
 18. [Sayohat (2)]({% post_url 2026-11-27-koreys-tili-2-18-sayohat-2 %})
 19. [Avtomobil ijaraga oliş]({% post_url 2026-11-28-koreys-tili-2-19-avtomobil-ijaraga-oliş %})
+20. [Yöqolgan narsani qidiriş]({% post_url 2026-11-28-koreys-tili-2-20-yöqolgan-narsani-qidiriş %})
 
 > Darslar mavzulari [KBS WORLD Learn Korean](https://world.kbs.co.kr/learn_korean/lessons/e_index.htm) kursi asosida tanlandi. Koreys sözlarining lotin yozuvidagi öqilişi rasmiy [Koreys tilini romanizatsiya qiliş qoidalari](https://www.korean.go.kr/front_eng/roman/roman_01.do) (Revised Romanization) böyiça berilgan.
 {: .prompt-info }
