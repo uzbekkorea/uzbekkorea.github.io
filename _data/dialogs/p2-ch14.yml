@@ -130,6 +130,7 @@ phrases:
     uz: Juda katta.
   - id: p08
     speaker: narrator
+    # ko audio adopted by ear: seed 7; the default seed gave only noise.
     ko: 딱 맞아요.
     rom: Ttak majayo.
     uz: Aynan töğri keldi.
