@@ -31,7 +31,9 @@
         <p class="dp-uz">{{ line.uz }}</p>
         <div class="dp-buttons">
           <button type="button" class="dp-say" data-lang="ko" aria-label="Koreysça tinglaş"><i class="fas fa-volume-up"></i> KO</button>
+          {% if include.section == 'dialog' %}
           <button type="button" class="dp-say" data-lang="uz" aria-label="Özbekça tinglaş"><i class="fas fa-volume-up"></i> UZ</button>
+          {% endif %}
         </div>
       </div>
     </li>
