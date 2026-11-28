@@ -12,6 +12,7 @@ Usage:
 
 Reads _data/dialogs/<name>.yml and writes assets/audio/<name>/:
     <id>-ko.m4a, <id>-uz.m4a   one clip per line and language
+                               (phrases get a Korean clip only)
     chapter.m4a                the whole dialog, Korean then Uzbek per line
     manifest.json              hash of what each clip was made from
 
@@ -124,13 +125,15 @@ def main():
     except (urllib.error.URLError, OSError):
         sys.exit("VoiceStudio is not running. Open the VoiceStudio app and try again.")
 
-    items = [it for section in ("dialog", "phrases") for it in data.get(section) or []]
+    # Phrases are spoken in Korean only; the Uzbek translation is shown as text
+    items = [(it, langs) for section, langs in (("dialog", ("ko", "uz")), ("phrases", ("ko",)))
+             for it in data.get(section) or []]
     changed = False
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        for it in items:
+        for it, langs in items:
             voice = data["speakers"][it["speaker"]]["voice"]
-            for lang in ("ko", "uz"):
+            for lang in langs:
                 # `tts` gives the text to speak when it differs from the text shown
                 text = (it.get("tts") or {}).get(lang) or it[lang]
                 if lang == "uz":
