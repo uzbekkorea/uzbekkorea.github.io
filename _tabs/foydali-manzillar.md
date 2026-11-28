@@ -1,5 +1,5 @@
 ---
-title: Foydali Manzillar
+title: Foydali manzillar
 icon: fas fa-address-book
 order: 5
 ---

@@ -1,6 +1,6 @@
 ---
 layout: archives
-title: Maqolalar Arxivi
+title: Maqolalar arxivi
 icon: fas fa-archive
 order: 3
 ---
