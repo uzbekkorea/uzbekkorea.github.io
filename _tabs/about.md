@@ -1,7 +1,7 @@
 ---
 title: Sayt haqida
 icon: fas fa-info-circle
-order: 6
+order: 5
 ---
 
 **Koreya Hayoti** — Koreyada yaşayotgan, öqiyotgan, işlayotgan yoki bu davlatga borişni rejalaştirayotgan özbekistonliklar uçun tajriba va maʼlumotlar töplami.

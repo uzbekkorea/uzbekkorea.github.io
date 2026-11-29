@@ -1,7 +1,7 @@
 ---
 title: Foydali manzillar
 icon: fas fa-address-book
-order: 5
+order: 3
 ---
 
 Koreyadagi Özbekiston diplomatik vakolatxonasi va boşqa foydali taşkilotlarning manzil va telefon raqamlari. Taksi haydovçisiga yoki xaritada qidirganda koreyscha manzilni körsating. Koreya içidan qönğiroq qilganda raqamni 0 bilan, çet eldan qönğiroq qilganda +82 bilan tering.
