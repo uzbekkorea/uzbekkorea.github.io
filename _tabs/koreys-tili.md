@@ -1,7 +1,7 @@
 ---
 title: Koreysça örganamiz
 icon: fas fa-language
-order: 4
+order: 2
 ---
 
 Koreys tilini noldan örganmoqçi bölganlar uçun qisqa darslar. Darslar koreys yozuvi — hangıl harflaridan boşlanib, asosiy grammatika qoidalari bilan davom etadi.
