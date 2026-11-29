@@ -17,10 +17,10 @@ Batçimdan keyin ㅇ bilan boşlanadigan böğin kelsa, batçim keyingi böğing
 
 | Yozilişi | Öqilişi | Maʼnosi |
 |----------|---------|---------|
-| 한국어 | [한구거] hangugeo | koreys tili |
-| 음악 | [으막] eumak | musiqa |
-| 옷이 | [오시] osi | kiyim (ega) |
-| 읽어요 | [일거요] ilgeoyo | öqiyman |
+| 한국어 | [한구거] hangugo | koreys tili |
+| 음악 | [으막] ımak | musiqa |
+| 옷이 | [오시] ösi | kiyim (ega) |
+| 읽어요 | [일거요] ilgoyö | öqiyman |
 
 ## 2. Burun tovuşiga aylaniş (비음화)
 
@@ -31,7 +31,7 @@ Batçimdan keyin ㅇ bilan boşlanadigan böğin kelsa, batçim keyingi böğing
 | 감사합니다 | [감사함니다] gamsahamnida | rahmat |
 | 입니다 | [임니다] imnida | ...dir |
 | 국물 | [궁물] gungmul | şörva suvi |
-| 거짓말 | [거진말] geojinmal | yolğon |
+| 거짓말 | [거진말] gojinmal | yolğon |
 
 ## 3. Taranglaşiş (경음화)
 
@@ -39,9 +39,9 @@ Batçimdan keyin ㅇ bilan boşlanadigan böğin kelsa, batçim keyingi böğing
 
 | Yozilişi | Öqilişi | Maʼnosi |
 |----------|---------|---------|
-| 학교 | [학꾜] hakgyo | maktab |
-| 식당 | [식땅] sikdang | oşxona, restoran |
-| 잡지 | [잡찌] japji | jurnal |
+| 학교 | [학꾜] hakkyö | maktab |
+| 식당 | [식땅] siktang | oşxona, restoran |
+| 잡지 | [잡찌] japçi | jurnal |
 
 ## 4. ㅎ bilan nafasli tovuş hosil bölişi (격음화)
 
@@ -49,8 +49,8 @@ Batçimdan keyin ㅇ bilan boşlanadigan böğin kelsa, batçim keyingi böğing
 
 | Yozilişi | Öqilişi | Maʼnosi |
 |----------|---------|---------|
-| 좋다 | [조타] jota | yaxşi |
-| 축하 | [추카] chuka | tabrik |
+| 좋다 | [조타] jöta | yaxşi |
+| 축하 | [추카] çuka | tabrik |
 | 입학 | [이팍] ipak | öqişga kiriş |
 
 ## 5. ㄴ ning ㄹ ga aylanişi (유음화)
@@ -60,8 +60,8 @@ Batçimdan keyin ㅇ bilan boşlanadigan böğin kelsa, batçim keyingi böğing
 | Yozilişi | Öqilişi | Maʼnosi |
 |----------|---------|---------|
 | 신라 | [실라] silla | Silla (qadimgi davlat) |
-| 연락 | [열락] yeollak | aloqa |
-| 설날 | [설랄] seollal | Koreys yangi yili |
+| 연락 | [열락] yollak | aloqa |
+| 설날 | [설랄] sollal | Koreys yangi yili |
 
 ## 6. ㄷ, ㅌ ning ㅈ, ㅊ ga aylanişi (구개음화)
 
@@ -69,7 +69,7 @@ Batçimdan keyin ㅇ bilan boşlanadigan böğin kelsa, batçim keyingi böğing
 
 | Yozilişi | Öqilişi | Maʼnosi |
 |----------|---------|---------|
-| 같이 | [가치] gachi | birga |
+| 같이 | [가치] gaçi | birga |
 | 굳이 | [구지] guji | ataylab |
 
 ## Maşq

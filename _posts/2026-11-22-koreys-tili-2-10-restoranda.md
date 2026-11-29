@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, restoran, ovqat]
 pin: false
 ---
 
-Koreys oşxonasi aççiq taomlari bilan maşhur. Şuning uçun restoranda taom tarkibini söray biliş va aççiqligini kamaytiriş iltimos qiliş juda foydali. Bu darsda Anvar va Jisu Dongdaemundagi kiçik restoranda keçki ovqat qiladi.
+Koreys oşxonasi aççiq taomlari bilan maşhur. Şuning uçun restoranda taom tarkibini söray biliş va aççiqligini kamaytiriş iltimos qiliş juda foydali. Bu darsda Anvar va Jisu Döngdemundagi kiçik restoranda keçki ovqat qiladi.
 
 ## Dialog
 
@@ -33,7 +33,7 @@ Taom nomidan keyin soni aytilib, 주세요 qöyiladi. Sanaş uçun koreysça son
 
 Göşt kabi taomlar köpinça **인분** (kişilik porsiya) bilan buyurtma qilinadi. 인분 xitoy-koreys sonlari bilan keladi:
 
-- 불고기 **2인분** (이 인분) 주세요. — Ikki kişilik bulgogi bering.
+- 불고기 **2인분** (이 인분) 주세요. — Ikki kişilik bulgögi bering.
 - 닭갈비 **3인분** (삼 인분) — uç kişilik dakgalbi (tovuq göştidan)
 
 Bir neçta taomni sanaşda **하고** (va) işlatiladi: 비빔밥**하고** 해물파전 하나 주세요.
@@ -68,14 +68,14 @@ Feʼlga -아/어 보다 qöşilsa, "sinab körmoq" maʼnosi çiqadi. -아/어 �
 - 입다 → **입어 보세요** (kiyib köring)
 - 가다 → **가 보세요** (borib köring)
 
-> Köp restoranlarda suv bepul, lekin uni özingiz olasiz: devorda **물은 셀프** (suv — özingizga özingiz) degan yozuv bölsa, suv va stakanlar burçakda turadi. Xodimni **저기요!** deb yoki stoldagi qönğiroq tugmasini bosib çaqiriladi. 반찬 (kiçik gazaklar) odatda bepul va ularni yana söraş mumkin. Hisob köpinça çiqişdagi kassada (카운터) tölanadi, çoy puli berilmaydi. Göşt solinmagan taomning ham sorpasi göştdan qaynatilgan bölişi mumkin, şuning uçun kerak bölsa, sorpasi haqida ham sörang. Halol restoranlar Seulda, masalan Itaewondagi masjid atrofida köp.
+> Köp restoranlarda suv bepul, lekin uni özingiz olasiz: devorda **물은 셀프** (suv — özingizga özingiz) degan yozuv bölsa, suv va stakanlar burçakda turadi. Xodimni **저기요!** deb yoki stoldagi qönğiroq tugmasini bosib çaqiriladi. 반찬 (kiçik gazaklar) odatda bepul va ularni yana söraş mumkin. Hisob köpinça çiqişdagi kassada (카운터) tölanadi, çoy puli berilmaydi. Göşt solinmagan taomning ham sorpasi göştdan qaynatilgan bölişi mumkin, şuning uçun kerak bölsa, sorpasi haqida ham sörang. Halol restoranlar Seulda, masalan Itevondagi masjid atrofida köp.
 {: .prompt-tip }
 
 ## Maşq
 
 Koreysça qanday aytiladi?
 
-1. Ikki kişilik bulgogi bering.
+1. Ikki kişilik bulgögi bering.
 2. Qanday göşt solinadi?
 3. Kamroq aççiq qilib bering.
 4. Bundan tatib köring.

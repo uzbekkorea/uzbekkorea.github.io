@@ -4,7 +4,7 @@ icon: fas fa-language
 order: 4
 ---
 
-Koreys tilini noldan örganmoqçi bölganlar uçun qisqa darslar. Darslar koreys yozuvi — hangul harflaridan boşlanib, asosiy grammatika qoidalari bilan davom etadi.
+Koreys tilini noldan örganmoqçi bölganlar uçun qisqa darslar. Darslar koreys yozuvi — hangıl harflaridan boşlanib, asosiy grammatika qoidalari bilan davom etadi.
 
 Koreys va özbek tillari grammatikasida öxşaşliklar köp: ikkala tilda ham gapning oxirida feʼl keladi va söz vazifasini qöşimçalar belgilaydi. Şu sababli özbek tilida gapiruvçilar uçun koreys grammatikasini tuşuniş ança oson.
 
@@ -36,8 +36,8 @@ Har bir darsda koreysça va özbekça audio bilan dialog bor.
 11. [Yöl söraş]({% post_url 2026-11-22-koreys-tili-2-11-yöl-söraş %})
 12. [Metroda (1)]({% post_url 2026-11-22-koreys-tili-2-12-metroda-1 %})
 13. [Metroda (2)]({% post_url 2026-11-26-koreys-tili-2-13-metroda-2 %})
-14. [Xarid (1): Dongdaemun]({% post_url 2026-11-26-koreys-tili-2-14-xarid-1-dongdaemun %})
-15. [Xarid (2): Insadong]({% post_url 2026-11-26-koreys-tili-2-15-xarid-2-insadong %})
+14. [Xarid (1): Döngdemun]({% post_url 2026-11-26-koreys-tili-2-14-xarid-1-dongdaemun %})
+15. [Xarid (2): Insadöng]({% post_url 2026-11-26-koreys-tili-2-15-xarid-2-insadong %})
 16. [Poçtada]({% post_url 2026-11-27-koreys-tili-2-16-poçtada %})
 17. [Sayohat (1)]({% post_url 2026-11-27-koreys-tili-2-17-sayohat-1 %})
 18. [Sayohat (2)]({% post_url 2026-11-27-koreys-tili-2-18-sayohat-2 %})

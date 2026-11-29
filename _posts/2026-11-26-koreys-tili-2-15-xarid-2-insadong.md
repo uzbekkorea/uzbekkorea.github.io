@@ -1,5 +1,5 @@
 ---
-title: "Koreys tili 2-qism, 15-dars: Xarid (2): Insadong"
+title: "Koreys tili 2-qism, 15-dars: Xarid (2): Insadöng"
 author:
   name: Koreyadagi Özbekistonliklar
   link: https://github.com/uzbekkorea
@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, xarid, sovğa]
 pin: false
 ---
 
-Insadong — Seul markazidagi anʼanaviy hunarmandçilik buyumlari, galereyalar va çoyxonalar köp köça. Yurtga qaytayotganda oila va döstlarga sovğa olib ketiş uçun qulay joy. Bu darsda Jisu Anvarni Insadongga olib boradi, Anvar esa ota-onasiga sovğa tanlaydi va ularni örab berişni söraydi.
+Insadöng — Seul markazidagi anʼanaviy hunarmandçilik buyumlari, galereyalar va çoyxonalar köp köça. Yurtga qaytayotganda oila va döstlarga sovğa olib ketiş uçun qulay joy. Bu darsda Jisu Anvarni Insadöngga olib boradi, Anvar esa ota-onasiga sovğa tanlaydi va ularni örab berişni söraydi.
 
 ## Dialog
 
@@ -65,7 +65,7 @@ Gap oxirida -(으)ㄴ/는데요 kelsa, gapiruvçi vaziyatni tuşuntirib, suhbatd
 
 Eslatma: restoran va kafelarda 포장 "olib ketiş uçun" degani: 포장해 주세요 — özim bilan olib ketaman.
 
-> Insadongda hanji (한지, koreys qoğozi), sopol idişlar, sadaf bilan bezalgan buyumlar, anʼanaviy çoy va şirinliklar sotiladi. Spiral şaklidagi Ssamziegil (쌈지길) binosida köplab kiçik hunarmandçilik dökonlari bor. Köçadagi anʼanaviy çoyxonalarda (전통찻집) dam olib, koreys çoyini tatib köriş mumkin. Ayrim arzon esdalik sovğalar boşqa mamlakatlarda işlab çiqarilgan bölişi mumkin, şuning uçun yorliğini tekşiring yoki sotuvçidan sörang.
+> Insadöngda hanji (한지, koreys qoğozi), sopol idişlar, sadaf bilan bezalgan buyumlar, anʼanaviy çoy va şirinliklar sotiladi. Spiral şaklidagi Ssamjigil (쌈지길) binosida köplab kiçik hunarmandçilik dökonlari bor. Köçadagi anʼanaviy çoyxonalarda (전통찻집) dam olib, koreys çoyini tatib köriş mumkin. Ayrim arzon esdalik sovğalar boşqa mamlakatlarda işlab çiqarilgan bölişi mumkin, şuning uçun yorliğini tekşiring yoki sotuvçidan sörang.
 {: .prompt-tip }
 
 ## Maşq

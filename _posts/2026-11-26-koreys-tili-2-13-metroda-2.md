@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, transport, metro]
 pin: false
 ---
 
-Anvar Jongno 3-ga (samga) bekatida 3-yönalişga ötdi. Endi u qayerda tuşişni va bekatdan qaysi çiqiş (출구) orqali çiqişni bilişi kerak. Bu darsda poyezddagi yölovçidan yöl söraymiz va poyezd içidagi eʼlonlarni tuşunişni örganamiz.
+Anvar Jöngnö 3-ga (samga) bekatida 3-yönalişga ötdi. Endi u qayerda tuşişni va bekatdan qaysi çiqiş (출구) orqali çiqişni bilişi kerak. Bu darsda poyezddagi yölovçidan yöl söraymiz va poyezd içidagi eʼlonlarni tuşunişni örganamiz.
 
 ## Dialog
 
@@ -58,7 +58,7 @@ Ot bilan esa faqat 전에 / 다음에 qöyiladi: 수업 전에 (darsdan oldin), 
 Poyezdda har bir bekat oldidan şunday eʼlon eşitiladi:
 
 - **이번 역은** 안국, 안국역입니다. — Bu bekat — Anguk.
-- **다음 역은** 경복궁역입니다. — Keyingi bekat — Gyeongbokgung.
+- **다음 역은** 경복궁역입니다. — Keyingi bekat — Gyongbökkung.
 - **내리실 문은** 오른쪽입니다. — Eşiklar öng tomondan oçiladi. (왼쪽 — çap tomon.)
 
 Boşqa yönalişga ötiş mumkin bölgan bekatda yana bir gap qöşiladi: ... 갈아타실 분은 이번 역에서 내리시기 바랍니다 — ... yönalişga ötmoqçi bölganlar şu bekatda tuşsin.

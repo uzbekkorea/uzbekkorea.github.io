@@ -4,7 +4,7 @@
 # and saved to assets/audio/p2-ch01/. Edit text here, then re-run the script.
 #
 # Fields: id (unique, used in audio file names), speaker (key of `speakers`),
-# ko (Korean), rom (Revised Romanization), uz (Uzbek, new alphabet).
+# ko (Korean), rom (Korean pronunciation in Uzbek letters), uz (Uzbek, new alphabet).
 # Optional per line:
 #   tts: { ko: "...", uz: "..." }  text to speak when it differs from the text shown
 #   duration: { ko: 0.8 }            fix a clip's length in seconds
@@ -34,47 +34,47 @@ dialog:
   - id: d01
     speaker: jisu
     ko: 안녕하세요!
-    rom: Annyeonghaseyo!
+    rom: Annyonghaseyö!
     uz: Assalomu alaykum!
   - id: d02
     speaker: anvar
     ko: 안녕하세요. 만나서 반갑습니다.
-    rom: Annyeonghaseyo. Mannaseo bangapseumnida.
+    rom: Annyonghaseyö. Mannaso bangapsımnida.
     uz: Assalomu alaykum. Tanişganimdan xursandman.
   - id: d03
     speaker: jisu
     ko: 저는 김지수예요. 이름이 뭐예요?
-    rom: Jeoneun Gim Jisuyeyo. Ireumi mwoyeyo?
+    rom: Jonın Kim Jisuyeyö. Irımi mvoyeyö?
     uz: Men Kim Jisuman. Ismingiz nima?
   - id: d04
     speaker: anvar
     ko: 제 이름은 안바르예요. 우즈베키스탄 사람이에요.
-    rom: Je ireumeun Anbareuyeyo. Ujeubekiseutan saramieyo.
+    rom: Je irımın Anbarıyeyö. Ujıbekisıtan saramieyö.
     uz: Mening ismim Anvar. Men özbekistonlikman.
   - id: d05
     speaker: jisu
     ko: 아, 그래요? 한국어를 잘하시네요!
-    rom: A, geuraeyo? Hangugeoreul jalhasineyo!
+    rom: A, gıreyö? Hangugorıl jalhasineyö!
     uz: Şundaymi? Koreys tilida yaxşi gapirar ekansiz!
   - id: d06
     speaker: anvar
     ko: 아니에요. 조금 해요.
-    rom: Anieyo. Jogeum haeyo.
+    rom: Anieyö. Jögım heyö.
     uz: Yöq, ozgina gapiraman.
   - id: d07
     speaker: jisu
     ko: 한국에 처음 왔어요?
-    rom: Hanguge cheoeum wasseoyo?
+    rom: Hanguge çoım vassoyö?
     uz: Koreyaga birinçi marta keldingizmi?
   - id: d08
     speaker: anvar
     ko: 네, 처음이에요.
-    rom: Ne, cheoeumieyo.
+    rom: Ne, çoımieyö.
     uz: Ha, birinçi marta.
   - id: d09
     speaker: jisu
     ko: 한국에 오신 것을 환영합니다!
-    rom: Hanguge osin geoseul hwanyeonghamnida!
+    rom: Hanguge ösin gosıl hvanyonghamnida!
     uz: Koreyaga xuş kelibsiz!
   - id: d10
     speaker: anvar
@@ -84,12 +84,12 @@ dialog:
   - id: d11
     speaker: jisu
     ko: 그럼, 안녕히 가세요.
-    rom: Geureom, annyeonghi gaseyo.
+    rom: Gırom, annyonghi gaseyö.
     uz: Unda, yaxşi boring.
   - id: d12
     speaker: anvar
     ko: 네, 안녕히 계세요.
-    rom: Ne, annyeonghi gyeseyo.
+    rom: Ne, annyonghi gyeseyö.
     uz: Yaxşi qoling.
 
 phrases:
@@ -103,27 +103,27 @@ phrases:
   - id: p02
     speaker: narrator
     ko: 아니요.
-    rom: Aniyo.
+    rom: Aniyö.
     uz: Yöq.
   - id: p03
     speaker: narrator
     ko: 여보세요.
-    rom: Yeoboseyo.
+    rom: Yoböseyö.
     uz: Allo.
   - id: p04
     speaker: narrator
     ko: 안녕하세요.
-    rom: Annyeonghaseyo.
+    rom: Annyonghaseyö.
     uz: Assalomu alaykum.
   - id: p05
     speaker: narrator
     ko: 안녕히 가세요.
-    rom: Annyeonghi gaseyo.
+    rom: Annyonghi gaseyö.
     uz: Yaxşi boring.
   - id: p06
     speaker: narrator
     ko: 안녕히 계세요.
-    rom: Annyeonghi gyeseyo.
+    rom: Annyonghi gyeseyö.
     uz: Yaxşi qoling.
   - id: p07
     speaker: narrator
@@ -133,12 +133,12 @@ phrases:
   - id: p08
     speaker: narrator
     ko: 죄송합니다.
-    rom: Joesonghamnida.
+    rom: Jvesönghamnida.
     uz: Keçirasiz.
   - id: p09
     speaker: narrator
     ko: 괜찮아요.
-    rom: Gwaenchanayo.
+    rom: Gvençanayö.
     uz: Heçqisi yöq.
   - id: p10
     speaker: narrator
@@ -148,20 +148,20 @@ phrases:
   - id: p11
     speaker: narrator
     ko: 잠깐만요.
-    rom: Jamkkanmanyo.
+    rom: Jamkkanmanyö.
     uz: Bir daqiqa.
   - id: p12
     speaker: narrator
     ko: 다시 한번 말해 주세요.
-    rom: Dasi hanbeon malhae juseyo.
+    rom: Dasi hanbon malhe juseyö.
     uz: Yana bir marta ayting.
   - id: p13
     speaker: narrator
     ko: 천천히 말해 주세요.
-    rom: Cheoncheonhi malhae juseyo.
+    rom: Çonçonhi malhe juseyö.
     uz: Sekinroq gapiring.
   - id: p14
     speaker: narrator
     ko: 알겠습니다.
-    rom: Algetseumnida.
+    rom: Algessımnida.
     uz: Tuşundim.

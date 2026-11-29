@@ -4,7 +4,7 @@
 # and saved to assets/audio/p2-ch20/. Edit text here, then re-run the script.
 #
 # Fields: id (unique, used in audio file names), speaker (key of `speakers`),
-# ko (Korean), rom (Revised Romanization), uz (Uzbek, new alphabet).
+# ko (Korean), rom (Korean pronunciation in Uzbek letters), uz (Uzbek, new alphabet).
 # Optional per line:
 #   tts: { ko: "...", uz: "..." }  text to speak when it differs from the text shown
 #   duration: { ko: 0.8 }            fix a clip's length in seconds
@@ -32,123 +32,123 @@ dialog:
   - id: d01
     speaker: anvar
     ko: 저기요, 지하철에 가방을 두고 내렸어요.
-    rom: Jeogiyo, jihacheore gabangeul dugo naeryeosseoyo.
+    rom: Jogiyö, jihaçore gabangıl dugö neryossoyö.
     uz: Keçirasiz, sumkamni metroda qoldirib tuşib qoldim.
   - id: d02
     speaker: staff
     ko: 몇 호선이었어요? 언제쯤 내리셨어요?
-    rom: Myeot hoseonieosseoyo? Eonjejjeum naeryeosyeosseoyo?
+    rom: Myot hösoniossoyö? Onjeççım neryosyossoyö?
     uz: Qaysi yönaliş edi? Taxminan qaçon tuşdingiz?
   - id: d03
     speaker: anvar
     ko: 2호선이에요. 30분쯤 전에 이 역에서 내렸어요.
     tts: { ko: "이 호선이에요. 삼십 분쯤 전에 이 역에서 내렸어요.", uz: "Ikkinçi yönaliş. Taxminan öttiz daqiqa oldin şu bekatda tuşdim." }
-    rom: Ihoseonieyo. Samsipbunjjeum jeone i yeogeseo naeryeosseoyo.
+    rom: Ihösonieyö. Samsippunççım jone i yogeso neryossoyö.
     uz: 2-yönaliş. Taxminan 30 daqiqa oldin şu bekatda tuşdim.
   - id: d04
     speaker: staff
     ko: 어떤 가방이에요?
-    rom: Eotteon gabangieyo?
+    rom: Otton gabangieyö?
     uz: Qanday sumka?
   - id: d05
     speaker: anvar
     ko: 검은색 배낭이에요. 별로 안 커요.
-    rom: Geomeunsaek baenangieyo. Byeollo an keoyo.
+    rom: Gomınsek benangieyö. Byollö an koyö.
     uz: Qora ryukzak. Unça katta emas.
   - id: d06
     speaker: staff
     ko: 안에 뭐가 있었어요?
-    rom: Ane mwoga isseosseoyo?
+    rom: Ane mvoga issossoyö?
     uz: Içida nima bor edi?
   - id: d07
     speaker: anvar
     ko: 노트북하고 한국어 책이 있었어요. 선반 위에 놓고 내린 것 같아요.
-    rom: Noteubukago hangugeo chaegi isseosseoyo. Seonban wie noko naerin geot gatayo.
+    rom: Nötıbukagö hangugo çegi issossoyö. Sonban vie nökö nerin got gatayö.
     uz: Noutbuk va koreys tili kitobi bor edi. Uni yuk tokçasida qoldirib ketganman şekilli.
   - id: d08
     speaker: staff
     ko: 잠깐만요, 확인해 볼게요.
-    rom: Jamkkanmanyo, hwaginhae bolgeyo.
+    rom: Jamkkanmanyö, hvaginhe bölgeyö.
     uz: Bir daqiqa, tekşirib köraman.
   - id: d09
     speaker: staff
     ko: 아직 들어온 가방은 없어요. 다른 역에서 찾으면 연락드릴게요.
-    rom: Ajik deureoon gabangeun eopseoyo. Dareun yeogeseo chajeumyeon yeollakdeurilgeyo.
+    rom: Ajik dıroön gabangın opsoyö. Darın yogeso çajımyon yollaktırilgeyö.
     uz: Hozirça bunday sumka kelmagan. Boşqa bekatda topilsa, sizga xabar beraman.
   - id: d10
     speaker: staff
     ko: 여기에 이름하고 연락처를 써 주세요.
-    rom: Yeogie ireumhago yeollakcheoreul sseo juseyo.
+    rom: Yogie irımhagö yollakçorıl sso juseyö.
     uz: Mana bu yerga ismingiz va telefon raqamingizni yozing.
   - id: d11
     speaker: anvar
     ko: 네. 휴대폰을 잃어버리지 않아서 다행이에요.
-    rom: Ne. Hyudaeponeul ireobeoriji anaseo dahaengieyo.
+    rom: Ne. Hyudepönıl iroboriji anaso dahengieyö.
     uz: Xöp. Yaxşiyamki, telefonimni yöqotmabman.
   - id: d12
     speaker: staff
     ko: 걱정하지 마세요. 꼭 찾으실 거예요.
-    rom: Geokjeonghaji maseyo. Kkok chajeusil geoyeyo.
+    rom: Gokçonghaji maseyö. Kkök çajısil goyeyö.
     uz: Xavotir olmang. Albatta topasiz.
 
 phrases:
   - id: p01
     speaker: narrator
     ko: 가방을 잃어버렸어요.
-    rom: Gabangeul ireobeoryeosseoyo.
+    rom: Gabangıl iroboryossoyö.
     uz: Sumkamni yöqotib qöydim.
   - id: p02
     speaker: narrator
     ko: 지갑을 잃어버렸어요.
-    rom: Jigabeul ireobeoryeosseoyo.
+    rom: Jigabıl iroboryossoyö.
     uz: Hamyonimni yöqotib qöydim.
   - id: p03
     speaker: narrator
     ko: 택시에 휴대폰을 두고 내렸어요.
-    rom: Taeksie hyudaeponeul dugo naeryeosseoyo.
+    rom: Teksie hyudepönıl dugö neryossoyö.
     uz: Telefonimni taksida qoldirib tuşib qoldim.
   - id: p04
     speaker: narrator
     ko: 지하철에서 잃어버린 것 같아요.
-    rom: Jihacheoreseo ireobeorin geot gatayo.
+    rom: Jihaçoreso iroborin got gatayö.
     uz: Şekilli, metroda yöqotganman.
   - id: p05
     speaker: narrator
     ko: 유실물 센터가 어디예요?
-    rom: Yusilmul senteoga eodiyeyo?
+    rom: Yusilmul sentoga odiyeyö?
     uz: Yöqolgan buyumlar bölimi qayerda?
   - id: p06
     speaker: narrator
     ko: 검은색 배낭이에요.
-    rom: Geomeunsaek baenangieyo.
+    rom: Gomınsek benangieyö.
     uz: Qora ryukzak.
   - id: p07
     speaker: narrator
     ko: 이만한 크기예요.
-    rom: Imanhan keugiyeyo.
+    rom: Imanhan kıgiyeyö.
     uz: Mana şunça kattalikda.
   - id: p08
     speaker: narrator
     ko: 안에 여권이 있어요.
-    rom: Ane yeogwoni isseoyo.
+    rom: Ane yogvoni issoyö.
     uz: Içida pasportim bor.
   - id: p09
     speaker: narrator
     ko: 경찰서가 어디예요?
-    rom: Gyeongchalseoga eodiyeyo?
+    rom: Gyongçalsoga odiyeyö?
     uz: Politsiya bölimi qayerda?
   - id: p10
     speaker: narrator
     ko: 분실 신고를 하고 싶어요.
-    rom: Bunsil singoreul hago sipeoyo.
+    rom: Bunsil singörıl hagö sipoyö.
     uz: Yöqotiş haqida ariza bermoqçiman.
   - id: p11
     speaker: narrator
     ko: 찾으면 연락 주세요.
-    rom: Chajeumyeon yeollak juseyo.
+    rom: Çajımyon yollak juseyö.
     uz: Topilsa, menga xabar bering.
   - id: p12
     speaker: narrator
     ko: 제 연락처예요.
-    rom: Je yeollakcheoyeyo.
+    rom: Je yollakçoyeyö.
     uz: Bu mening telefon raqamim.

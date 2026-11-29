@@ -56,7 +56,7 @@ Tajribani bildiradi: biror işni oldin qilganmisiz yoki yöq. Feʼl özagi unli 
 - 가다 → **간 적이 없어요** (bormaganman)
 - 먹다 → **먹은 적이 있어요** (yeganman)
 
-Savol: 경복궁에 간 적이 있어요? — Gyeongbokgungga borganmisiz?
+Savol: 경복궁에 간 적이 있어요? — Gyongbökkungga borganmisiz?
 
 ### -(으)ㄹ 수 있다/없다 — "...a olaman / ...a olmayman"
 
@@ -66,7 +66,7 @@ Imkoniyat yoki qobiliyatni bildiradi. Unli yoki ㄹ dan keyin **-ㄹ 수 있다*
 - 내리다 → **내릴 수 있어요** (tuşa olasiz)
 - 먹다 → **먹을 수 없어요** (yey olmayman)
 
-> Seuldagi eng maşhur saroy — Gyeongbokgung (경복궁) seşanba kunlari yopiq. Saroy darvozasi oldida kuniga bir neçta marta soqçilarning almaşiş marosimi (수문장 교대의식) ötkaziladi. Saroyda ingliz, yapon va xitoy tillarida bepul ekskursiyalar ham bor. Iş vaqti, marosim va ekskursiya jadvalini saroyning rasmiy saytidan oldindan tekşiring.
+> Seuldagi eng maşhur saroy — Gyongbökkung (경복궁) seşanba kunlari yopiq. Saroy darvozasi oldida kuniga bir neçta marta soqçilarning almaşiş marosimi (수문장 교대의식) ötkaziladi. Saroyda ingliz, yapon va xitoy tillarida bepul ekskursiyalar ham bor. Iş vaqti, marosim va ekskursiya jadvalini saroyning rasmiy saytidan oldindan tekşiring.
 {: .prompt-tip }
 
 ## Maşq
@@ -76,7 +76,7 @@ Koreysça qanday aytiladi?
 1. Soat neçada jönaydi?
 2. Bilet qança turadi?
 3. Bron qilsa böladimi?
-4. Gyeongbokgung saroyiga borganmisiz?
+4. Gyongbökkung saroyiga borganmisiz?
 
 > Javoblar: 1. 몇 시에 출발해요? 2. 표는 얼마예요? 3. 예약할 수 있어요? 4. 경복궁에 간 적이 있어요?
 {: .prompt-info }

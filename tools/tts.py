@@ -47,6 +47,7 @@ UZ_OLD_SPELLING = {
     "ş": "sh", "Ş": "Sh",
     "ç": "ch", "Ç": "Ch",
     "ʼ": "'",
+    "ı": "i",  # ㅡ in Korean names (Gangnıng); the current alphabet has no ı
 }
 
 

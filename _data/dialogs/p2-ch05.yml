@@ -4,7 +4,7 @@
 # and saved to assets/audio/p2-ch05/. Edit text here, then re-run the script.
 #
 # Fields: id (unique, used in audio file names), speaker (key of `speakers`),
-# ko (Korean), rom (Revised Romanization), uz (Uzbek, new alphabet).
+# ko (Korean), rom (Korean pronunciation in Uzbek letters), uz (Uzbek, new alphabet).
 # Optional per line:
 #   tts: { ko: "...", uz: "..." }  text to speak when it differs from the text shown
 #   duration: { ko: 0.8 }            fix a clip's length in seconds
@@ -32,123 +32,123 @@ dialog:
   - id: d01
     speaker: anvar
     ko: 실례합니다. 서울역에 어떻게 가요?
-    rom: Sillyehamnida. Seoullyeoge eotteoke gayo?
+    rom: Sillyehamnida. Soullyoge ottoke gayö?
     uz: Keçirasiz, Seul vokzaliga qanday borsam böladi?
   - id: d02
     speaker: staff
     ko: 공항철도나 공항버스를 타세요.
-    rom: Gonghangcheoldona gonghangbeoseureul taseyo.
+    rom: Gönghangçoldöna gönghangbosırıl taseyö.
     uz: Aeroport poyezdi yoki aeroport avtobusida borişingiz mumkin.
   - id: d03
     speaker: anvar
     ko: 어느 게 더 빨라요?
-    rom: Eoneu ge deo ppallayo?
+    rom: Onı ge do ppallayö?
     uz: Qaysi biri tezroq?
   - id: d04
     speaker: staff
     ko: 공항철도가 더 빨라요. 서울역까지 한 시간쯤 걸려요.
-    rom: Gonghangcheoldoga deo ppallayo. Seoullyeokkaji han siganjjeum geollyeoyo.
+    rom: Gönghangçoldöga do ppallayö. Soullyokkaji han siganççım gollyoyö.
     uz: Poyezd tezroq. Seul vokzaligaça bir soatça vaqt oladi.
   - id: d05
     speaker: anvar
     ko: 표는 어디에서 사요?
-    rom: Pyoneun eodieseo sayo?
+    rom: Pyönın odieso sayö?
     uz: Biletni qayerdan olaman?
   - id: d06
     speaker: staff
     ko: 교통카드를 사서 타시면 돼요. 편의점에서 팔아요.
-    rom: Gyotongkadeureul saseo tasimyeon dwaeyo. Pyeonuijeomeseo parayo.
+    rom: Gyötöngkadırıl saso tasimyon dveyö. Pyonijomeso parayö.
     uz: Transport kartasini olib, şu bilan minsangiz böladi. Dökonda sotiladi.
   - id: d07
     speaker: anvar
     ko: 충전도 편의점에서 해요?
-    rom: Chungjeondo pyeonuijeomeseo haeyo?
+    rom: Çungjondö pyonijomeso heyö?
     uz: Kartaga pulni ham dökonda solamanmi?
   - id: d08
     speaker: staff
     ko: 네, 편의점이나 역에서 충전할 수 있어요.
-    rom: Ne, pyeonuijeomina yeogeseo chungjeonhal su isseoyo.
+    rom: Ne, pyonijomina yogeso çungjonhal su issoyö.
     uz: Ha, dökonda yoki bekatda pul solsangiz böladi.
   - id: d09
     speaker: anvar
     ko: 공항철도 타는 곳은 어디예요?
-    rom: Gonghangcheoldo taneun goseun eodiyeyo?
+    rom: Gönghangçoldö tanın gösın odiyeyö?
     uz: Poyezdga qayerdan çiqiladi?
   - id: d10
     speaker: staff
     ko: 지하 1층으로 내려가세요. 표지판을 따라가시면 돼요.
     tts: { ko: "지하 일 층으로 내려가세요. 표지판을 따라가시면 돼요.", uz: "Yer osti birinçi qavatiga tuşing. Körsatkiçlar böyiça borsangiz böladi." }
-    rom: Jiha il cheungeuro naeryeogaseyo. Pyojipaneul ttaragasimyeon dwaeyo.
+    rom: Jiha il çıngırö neryogaseyö. Pyöjipanıl ttaragasimyon dveyö.
     uz: Yer osti 1-qavatiga tuşing. Körsatkiçlar böyiça borsangiz böladi.
   - id: d11
     speaker: anvar
     ko: 정말 감사합니다.
-    rom: Jeongmal gamsahamnida.
+    rom: Jongmal gamsahamnida.
     uz: Katta rahmat.
   - id: d12
     speaker: staff
     ko: 즐거운 여행 되세요.
-    rom: Jeulgeoun yeohaeng doeseyo.
+    rom: Jılgoun yoheng dveseyö.
     uz: Sayohatingiz yaxşi ötsin.
 
 phrases:
   - id: p01
     speaker: narrator
     ko: 안내 데스크가 어디에 있어요?
-    rom: Annae deseukeuga eodie isseoyo?
+    rom: Anne desıkıga odie issoyö?
     uz: Maʼlumot byurosi qayerda?
   - id: p02
     speaker: narrator
     ko: 서울역에 어떻게 가요?
-    rom: Seoullyeoge eotteoke gayo?
+    rom: Soullyoge ottoke gayö?
     uz: Seul vokzaliga qanday boriladi?
   - id: p03
     speaker: narrator
     ko: 공항버스는 어디에서 타요?
-    rom: Gonghangbeoseuneun eodieseo tayo?
+    rom: Gönghangbosının odieso tayö?
     uz: Aeroport avtobusiga qayerdan çiqiladi?
   - id: p04
     speaker: narrator
     ko: 시간이 얼마나 걸려요?
-    rom: Sigani eolmana geollyeoyo?
+    rom: Sigani olmana gollyoyö?
     uz: Qança vaqt oladi?
   - id: p05
     speaker: narrator
     ko: 어느 게 더 빨라요?
-    rom: Eoneu ge deo ppallayo?
+    rom: Onı ge do ppallayö?
     uz: Qaysi biri tezroq?
   - id: p06
     speaker: narrator
     ko: 교통카드는 어디에서 사요?
-    rom: Gyotongkadeuneun eodieseo sayo?
+    rom: Gyötöngkadının odieso sayö?
     uz: Transport kartasini qayerdan olsa böladi?
   - id: p07
     speaker: narrator
     ko: 유심 카드는 어디에서 사요?
-    rom: Yusim kadeuneun eodieseo sayo?
+    rom: Yusim kadının odieso sayö?
     uz: SIM kartani qayerdan olsa böladi?
   - id: p08
     speaker: narrator
     ko: 택시 타는 곳이 어디예요?
-    rom: Taeksi taneun gosi eodiyeyo?
+    rom: Teksi tanın gösi odiyeyö?
     uz: Taksi bekati qayerda?
   - id: p09
     speaker: narrator
     ko: 지도 있어요?
-    rom: Jido isseoyo?
+    rom: Jidö issoyö?
     uz: Xarita bormi?
   - id: p10
     speaker: narrator
     ko: 화장실이 어디예요?
-    rom: Hwajangsiri eodiyeyo?
+    rom: Hvajangsiri odiyeyö?
     uz: Hojatxona qayerda?
   - id: p11
     speaker: narrator
     ko: 다시 한번 말씀해 주세요.
-    rom: Dasi hanbeon malsseumhae juseyo.
+    rom: Dasi hanbon malssımhe juseyö.
     uz: Yana bir marta aytib yuboring.
   - id: p12
     speaker: narrator
     ko: 천천히 말씀해 주세요.
-    rom: Cheoncheonhi malsseumhae juseyo.
+    rom: Çonçonhi malssımhe juseyö.
     uz: Sekinroq gapirib bering.
