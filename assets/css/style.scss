@@ -1,4 +1,7 @@
 ---
 ---
 
+/* number of sidebar items: home + tabs, drives the nav cursor position */
+$tab-count: {{ site.tabs | size | plus: 1 }};
+
 @import "uzbekkorea";
