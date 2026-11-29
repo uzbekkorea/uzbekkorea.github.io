@@ -9,7 +9,7 @@ tags: [soğliq suğurtasi, tibbiyot, çet ellik, işlaş, öqiş, koreys tabobat
 pin: false
 ---
 
-Koreyada 6 oydan ortiq yaşaydigan çet elliklar Milliy soğliq suğurtasiga (국민건강보험, *gukmin geongang boheom*) albatta aʼzo bölişlari kerak. Suğurta bilan şifoxona va dorixonalarda Koreya fuqarolari bilan bir xil imtiyozlardan foydalaniş mumkin. Uşbu maqolada suğurtaga qanday qöşiliş, badal qanday hisoblaniş va çet elliklar uçun xizmat markazlari haqida, şuningdek, koreys anʼanaviy tabobati (한의학, *hanuihak*) haqida söz yuritamiz.
+Koreyada 6 oydan ortiq yaşaydigan çet elliklar Milliy soğliq suğurtasiga (국민건강보험, *kungmin gongang bohom*) albatta aʼzo bölişlari kerak. Suğurta bilan şifoxona va dorixonalarda Koreya fuqarolari bilan bir xil imtiyozlardan foydalaniş mumkin. Uşbu maqolada suğurtaga qanday qöşiliş, badal qanday hisoblaniş va çet elliklar uçun xizmat markazlari haqida, şuningdek, koreys anʼanaviy tabobati (한의학, *hanihak*) haqida söz yuritamiz.
 
 ## Koreya Milliy soğliq suğurtasi tizimi
 
@@ -67,7 +67,7 @@ Badal şaxs (oila) daromadi va mol-mulkiga qarab hisoblanadi. Tan olingan qoçoq
 
 ## Çet elliklar uçun NHIS xizmat markazlari
 
-Milliy soğliq suğurtasi xizmati çet elliklar va xorijdagi koreyslar uçun maxsus xizmat markazlarini taşkil qilgan. Markazlar **Seul, Ansan, Suvon, Inçxon va Uijonbu** şaharlarida joylaşgan.
+Milliy soğliq suğurtasi xizmati çet elliklar va xorijdagi koreyslar uçun maxsus xizmat markazlarini taşkil qilgan. Markazlar **Seul, Ansan, Suvon, Inçon va Ijongbu** şaharlarida joylaşgan.
 
 Markazlarda quyidagi xizmatlar körsatiladi:
 - Suğurtaga aʼzo böliş va aʼzolikni toxtatiş
@@ -77,27 +77,27 @@ Markazlarda quyidagi xizmatlar körsatiladi:
 Iş tartibi:
 - Duşanbadan jumagaça, soat 9:00 dan 18:00 gaça
 - Sifatli maslahat uçun xizmat **oldindan bron qiliş** asosida işlaydi
-- Duşanba kunlari soat 9:00–13:00 oraliğida band bölgani sababli bron qilmasdan kelganlar qabul qilinmaydi
+- Duşanba kunlari soat 9:00–13:00 oraliğida tirband bölgani sababli bron qilmasdan kelganlar qabul qilinmaydi
 
 > Bron qilişni NHIS saytida taşrif kunidan **kamida bir kun oldin** amalga oşiring. Bron qilingan kunning özida uni bekor qiliş yoki özgartiriş mumkin emas. Har bir markaz öz hududidagi yaşovçilarga xizmat körsatadi; boşqa hududlarda yaşovçilar öz hududidagi NHIS filialiga murojaat qilişlari mumkin.
 {: .prompt-info }
 
 ## Koreys anʼanaviy tabobati (한의학)
 
-Koreys anʼanaviy tabobati tanadagi muvozanat va uyğunlikka asoslangan tibbiyot tizimidir. U in va yan hamda beş unsur nazariyasiga tayanib, hayotiy quvvat va qon aylanişini tartibga soliş orqali kasalliklarning oldini oliş va davolaşga qaratilgan. Koreyada bunday davolaş anʼanaviy tabobat klinikalari — **한의원** (*hanuiwon*) da amalga oşiriladi.
+Koreys anʼanaviy tabobati tanadagi muvozanat va uyğunlikka asoslangan tibbiyot tizimidir. U in va yan hamda beş unsur nazariyasiga tayanib, hayotiy quvvat va qon aylanişini tartibga soliş orqali kasalliklarning oldini oliş va davolaşga qaratilgan. Koreyada bunday davolaş anʼanaviy tabobat klinikalari — **한의원** (*hanivon*) da amalga oşiriladi.
 
 ### Asosiy davolaş usullari
 
-**Igna bilan davolaş (침, *chim*)**
+**Igna bilan davolaş (침, *çim*)**
 Tanadagi maxsus nuqtalarga ingiçka ignalar sançiladi. Bu quvvat va qon aylanişini tartibga solib, oğriqni kamaytiradi va tana faoliyatini tiklaşga yordam beradi. Hozirda ignaga yengil elektr toki ulanadigan elektroakupunktura ham keng qöllanadi.
 
-**Kuydiriş (뜸, *tteum*)**
+**Kuydiriş (뜸, *tim*)**
 Quritilgan şuvoq (ermon) yoqilib, uning issiqligi tana nuqtalariga beriladi. Bu tanani isitadi va qon aylanişini yaxşilaydi. Surunkali oğriq, sovuq bilan boğliq alomatlar va çarçoqda qöllanadi, köpincha igna bilan birga qilinadi.
 
 **Giyohli dorilar (한약, *hanyak*)**
 Asosan ösimliklar, şuningdek, hayvon va mineral moddalardan bemorning tana tuzilişi va holatiga qarab tayyorlanadi. Qaynatma, hab yoki kukun şaklida isteʼmol qilinadi.
 
-**Banka qöyiş (부항, *buhang*)**
+**Banka qöyiş (부항, *puhang*)**
 Teriga banka şaklidagi idişlar qöyilib, vaqtinçalik sörilma hosil qilinadi. Bu qon aylanişini yaxşilaydi va muşaklarni böşaştiradi. Asosan yelka va bel sohasida qöllanadi.
 
 ### Çet elliklar orasida maşhur xizmatlar
