@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, mehmonxona]
 pin: false
 ---
 
-Taksi Anvarni Dongdaemundagi mehmonxonaga olib keldi. U joyni oldindan bron qilmagan, şuning uçun qabulxonada (프런트) böş xona bor-yöqligini söraydi. Bu darsda xona söraş, narxni bilib oliş va xonaga joylaşiş uçun kerak böladigan iboralarni örganamiz.
+Taksi Anvarni Döngdemundagi mehmonxonaga olib keldi. U joyni oldindan bron qilmagan, şuning uçun qabulxonada (프런트) böş xona bor-yöqligini söraydi. Bu darsda xona söraş, narxni bilib oliş va xonaga joylaşiş uçun kerak böladigan iboralarni örganamiz.
 
 ## Dialog
 

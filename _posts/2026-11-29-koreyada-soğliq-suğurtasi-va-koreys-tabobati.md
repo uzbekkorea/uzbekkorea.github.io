@@ -9,7 +9,7 @@ tags: [soğliq suğurtasi, tibbiyot, çet ellik, işlaş, öqiş, koreys tabobat
 pin: false
 ---
 
-Koreyada 6 oydan ortiq yaşaydigan çet elliklar Milliy soğliq suğurtasiga (국민건강보험, *kungmin gongang bohom*) albatta aʼzo bölişlari kerak. Suğurta bilan şifoxona va dorixonalarda Koreya fuqarolari bilan bir xil imtiyozlardan foydalaniş mumkin. Uşbu maqolada suğurtaga qanday qöşiliş, badal qanday hisoblaniş va çet elliklar uçun xizmat markazlari haqida, şuningdek, koreys anʼanaviy tabobati (한의학, *hanihak*) haqida söz yuritamiz.
+Koreyada 6 oydan ortiq yaşaydigan çet elliklar Milliy soğliq suğurtasiga (국민건강보험, *gungmin gongang böhom*) albatta aʼzo bölişlari kerak. Suğurta bilan şifoxona va dorixonalarda Koreya fuqarolari bilan bir xil imtiyozlardan foydalaniş mumkin. Uşbu maqolada suğurtaga qanday qöşiliş, badal qanday hisoblaniş va çet elliklar uçun xizmat markazlari haqida, şuningdek, koreys anʼanaviy tabobati (한의학, *hanihak*) haqida söz yuritamiz.
 
 ## Koreya Milliy soğliq suğurtasi tizimi
 
@@ -91,13 +91,13 @@ Koreys anʼanaviy tabobati tanadagi muvozanat va uyğunlikka asoslangan tibbiyot
 **Igna bilan davolaş (침, *çim*)**
 Tanadagi maxsus nuqtalarga ingiçka ignalar sançiladi. Bu quvvat va qon aylanişini tartibga solib, oğriqni kamaytiradi va tana faoliyatini tiklaşga yordam beradi. Hozirda ignaga yengil elektr toki ulanadigan elektroakupunktura ham keng qöllanadi.
 
-**Kuydiriş (뜸, *tim*)**
+**Kuydiriş (뜸, *ttım*)**
 Quritilgan şuvoq (ermon) yoqilib, uning issiqligi tana nuqtalariga beriladi. Bu tanani isitadi va qon aylanişini yaxşilaydi. Surunkali oğriq, sovuq bilan boğliq alomatlar va çarçoqda qöllanadi, köpincha igna bilan birga qilinadi.
 
 **Giyohli dorilar (한약, *hanyak*)**
 Asosan ösimliklar, şuningdek, hayvon va mineral moddalardan bemorning tana tuzilişi va holatiga qarab tayyorlanadi. Qaynatma, hab yoki kukun şaklida isteʼmol qilinadi.
 
-**Banka qöyiş (부항, *puhang*)**
+**Banka qöyiş (부항, *buhang*)**
 Teriga banka şaklidagi idişlar qöyilib, vaqtinçalik sörilma hosil qilinadi. Bu qon aylanişini yaxşilaydi va muşaklarni böşaştiradi. Asosan yelka va bel sohasida qöllanadi.
 
 ### Çet elliklar orasida maşhur xizmatlar

@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, aeroport]
 pin: false
 ---
 
-Samolyotdan tuşgandan keyin birinçi bosqiç — pasport nazorati. Çegara xodimi odatda qayerdan kelganingiz, nima maqsadda kelganingiz va qança qoliş niyatingiz haqida söraydi. Bu darsda Anvar Incheon aeroportida pasport nazoratidan ötadi.
+Samolyotdan tuşgandan keyin birinçi bosqiç — pasport nazorati. Çegara xodimi odatda qayerdan kelganingiz, nima maqsadda kelganingiz va qança qoliş niyatingiz haqida söraydi. Bu darsda Anvar Inçon aeroportida pasport nazoratidan ötadi.
 
 ## Dialog
 

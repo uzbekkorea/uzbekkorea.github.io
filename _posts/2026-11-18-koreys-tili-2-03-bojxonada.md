@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, aeroport]
 pin: false
 ---
 
-Pasport nazoratidan keyin yuklaringizni olib, bojxonadan ötasiz. Bojxona xodimi deklaratsiya qilinadigan narsangiz bor-yöqligini söraydi va baʼzan sumkani oçib körsatişni iltimos qiladi. Bu darsda Anvar Incheon aeroporti bojxonasidan ötadi.
+Pasport nazoratidan keyin yuklaringizni olib, bojxonadan ötasiz. Bojxona xodimi deklaratsiya qilinadigan narsangiz bor-yöqligini söraydi va baʼzan sumkani oçib körsatişni iltimos qiladi. Bu darsda Anvar Inçon aeroporti bojxonasidan ötadi.
 
 ## Dialog
 

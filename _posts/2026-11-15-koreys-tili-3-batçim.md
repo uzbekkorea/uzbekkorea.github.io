@@ -38,11 +38,11 @@ Ayrim böğinlarda ikki undoşli batçim keladi. Bunda odatda faqat bittasi öqi
 | Söz | Talaffuzi | Maʼnosi |
 |-----|-----------|---------|
 | 닭 | [닥] dak | tovuq |
-| 읽다 | [익따] ikda | öqimoq |
-| 앉다 | [안따] anda | ötirmoq |
+| 읽다 | [익따] ikta | öqimoq |
+| 앉다 | [안따] antta | ötirmoq |
 | 많다 | [만타] manta | köp |
-| 없다 | [업따] eopda | yöq |
-| 여덟 | [여덜] yeodeol | sakkiz |
+| 없다 | [업따] opta | yöq |
+| 여덟 | [여덜] yodol | sakkiz |
 | 삶 | [삼] sam | hayot |
 
 ## Batçim nima uçun muhim
@@ -62,5 +62,5 @@ Batçim keyingi darslarda örganiladigan qöşimçalarni tanlaşga ham taʼsir q
 
 Talaffuzini yozing: 집, 옆, 있다, 부엌, 젊다
 
-> Javoblar: [집] jip (uy), [엽] yeop (yon), [읻따] itda (bor), [부억] bueok (oşxona), [점따] jeomda (yoş)
+> Javoblar: [집] jip (uy), [엽] yop (yon), [읻따] itta (bor), [부억] buok (oşxona), [점따] jomtta (yoş)
 {: .prompt-info }

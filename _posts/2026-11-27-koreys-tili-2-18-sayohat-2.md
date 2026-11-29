@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, sayohat]
 pin: false
 ---
 
-Şahar sayohati avtobusi Anvarni Gyeongbokgung saroyiga olib keldi. U yerda uni dösti Jisu kutib turibdi. Bu darsda bilet oliş, saroyda nima mumkin va nima mumkin emasligini söraş hamda begona odamdan suratga olib beriş iltimos qilişni örganamiz.
+Şahar sayohati avtobusi Anvarni Gyongbökkung saroyiga olib keldi. U yerda uni dösti Jisu kutib turibdi. Bu darsda bilet oliş, saroyda nima mumkin va nima mumkin emasligini söraş hamda begona odamdan suratga olib beriş iltimos qilişni örganamiz.
 
 ## Dialog
 
@@ -63,7 +63,7 @@ Vaqt haqida söraş uçun **언제** (qaçon) işlatiladi: 언제 지었어요? 
 - 2026년 — 이천이십육 년
 - 600년 — 육백 년 (olti yuz yil)
 
-> Hanbok (한복, koreys milliy kiyimi) kiygan kişilar Gyeongbokgung va Seuldagi boşqa qirollik saroylariga bepul kiradi. Saroylar yaqinida hanbokni bir neça soatga ijaraga beradigan dökonlar köp. Saroyda kattalar uçun bilet taxminan 3 000 von, lekin narxlar özgarişi mumkin.
+> Hanbök (한복, koreys milliy kiyimi) kiygan kişilar Gyongbökkung va Seuldagi boşqa qirollik saroylariga bepul kiradi. Saroylar yaqinida hanbökni bir neça soatga ijaraga beradigan dökonlar köp. Saroyda kattalar uçun bilet taxminan 3 000 von, lekin narxlar özgarişi mumkin.
 {: .prompt-tip }
 
 ## Maşq

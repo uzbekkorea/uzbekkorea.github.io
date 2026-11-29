@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, transport, avtomobil]
 pin: false
 ---
 
-Şahardan taşqarida, masalan, Jeju orolida yoki Gangneung kabi dengiz böyidagi şaharlarda maşina bilan sayohat qiliş ança qulay. Bu darsda Anvar Gangneungga boriş uçun ijara punktidan (렌터카) maşina oladi: neça kunga olişni, hujjatlarni, suğurta va benzin haqidagi şartlarni kelişib oladi.
+Şahardan taşqarida, masalan, Jeju orolida yoki Gangnıng kabi dengiz böyidagi şaharlarda maşina bilan sayohat qiliş ança qulay. Bu darsda Anvar Gangnıngga boriş uçun ijara punktidan (렌터카) maşina oladi: neça kunga olişni, hujjatlarni, suğurta va benzin haqidagi şartlarni kelişib oladi.
 
 ## Dialog
 

@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, transport, taksi]
 pin: false
 ---
 
-Yuklar köp bölsa yoki manzil metrodan uzoq bölsa, taksi qulay. Koreys taksi haydovçilari köpinça faqat koreysça gapiradi, şuning uçun manzilni telefonda yozib körsatiş eng oson yöl. Bu darsda Anvar Seul vokzalidan taksiga ötirib, Dongdaemunga boradi.
+Yuklar köp bölsa yoki manzil metrodan uzoq bölsa, taksi qulay. Koreys taksi haydovçilari köpinça faqat koreysça gapiradi, şuning uçun manzilni telefonda yozib körsatiş eng oson yöl. Bu darsda Anvar Seul vokzalidan taksiga ötirib, Döngdemunga boradi.
 
 ## Dialog
 

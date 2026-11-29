@@ -1,5 +1,5 @@
 ---
-title: "Koreys tili 2-qism, 14-dars: Xarid (1): Dongdaemun"
+title: "Koreys tili 2-qism, 14-dars: Xarid (1): Döngdemun"
 author:
   name: Koreyadagi Özbekistonliklar
   link: https://github.com/uzbekkorea
@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, xarid, kiyim]
 pin: false
 ---
 
-Dongdaemun — Seuldagi eng katta kiyim bozorlaridan biri. Bu yerda köçadagi kiçik dökonlar ham, köp qavatli savdo markazlari ham bor. Bu darsda Anvar qişki kurtka sotib oladi: ölçam söraydi, kiyib köradi va narxni biroz tuşirişni iltimos qiladi.
+Döngdemun — Seuldagi eng katta kiyim bozorlaridan biri. Bu yerda köçadagi kiçik dökonlar ham, köp qavatli savdo markazlari ham bor. Bu darsda Anvar qişki kurtka sotib oladi: ölçam söraydi, kiyib köradi va narxni biroz tuşirişni iltimos qiladi.
 
 ## Dialog
 
@@ -65,7 +65,7 @@ Sifat otdan oldin kelganda unga **-(으)ㄴ** qöşiladi. Özagi unli bilan tuga
 
 Köp dökonlarda S, M, L (스몰, 미디엄, 라지) belgilari işlatiladi. Erkaklar kiyimida köpinça raqamlar ham uçraydi: 95 — M, 100 — L, 105 — XL.
 
-> Dongdaemundagi köçadagi dökonlar va bozorlarda narxni biroz tuşirişni söraş odatiy hol, lekin universal magazinlar (백화점) va narxi yozib qöyilgan dökonlarda savdolaşilmaydi. Dongdaemundagi köp savdo markazlari keçasi keç soatlargaça işlaydi; ulgurji bozorlarning ayrimlari esa keçasi oçiladi, işlaş vaqtini oldindan tekşiring. Sayyohlar "Tax Free" belgisi bor dökonlarda maʼlum summadan oşgan xarid uçun pasport körsatib, soliqning bir qismini qaytarib olişi mumkin.
+> Döngdemundagi köçadagi dökonlar va bozorlarda narxni biroz tuşirişni söraş odatiy hol, lekin universal magazinlar (백화점) va narxi yozib qöyilgan dökonlarda savdolaşilmaydi. Döngdemundagi köp savdo markazlari keçasi keç soatlargaça işlaydi; ulgurji bozorlarning ayrimlari esa keçasi oçiladi, işlaş vaqtini oldindan tekşiring. Sayyohlar "Tax Free" belgisi bor dökonlarda maʼlum summadan oşgan xarid uçun pasport körsatib, soliqning bir qismini qaytarib olişi mumkin.
 {: .prompt-tip }
 
 ## Maşq

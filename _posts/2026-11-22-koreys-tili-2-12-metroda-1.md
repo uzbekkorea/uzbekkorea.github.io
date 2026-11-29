@@ -9,7 +9,7 @@ tags: [koreys tili, muloqot, audio, transport, metro]
 pin: false
 ---
 
-Seulda şahar böylab yurişning eng qulay va arzon yöli — metro (지하철). Yönalişlar köp, şuning uçun qaysi yönalişga çiqiş va qayerda boşqa yönalişga ötişni bilib oliş kerak. Bu darsda Anvar Dongdaemun bekatida xodimdan Gyeongbokgung saroyiga qanday borişni söraydi.
+Seulda şahar böylab yurişning eng qulay va arzon yöli — metro (지하철). Yönalişlar köp, şuning uçun qaysi yönalişga çiqiş va qayerda boşqa yönalişga ötişni bilib oliş kerak. Bu darsda Anvar Döngdemun bekatida xodimdan Gyongbökkung saroyiga qanday borişni söraydi.
 
 ## Dialog
 
@@ -41,7 +41,7 @@ Qaysi yönaliş ekanini söraş uçun **몇 호선**? deyiladi. Ayrim yönalişl
 
 갈아타다 — boşqa transportga ötmoq. Qayerda ötiş 에서 (2-dars), qaysi yönalişga ötiş (으)로 (6-dars) bilan aytiladi:
 
-- 종로3가역**에서** 3호선**으로** 갈아타세요. — Jongno 3-ga (samga) bekatida 3-yönalişga öting.
+- 종로3가역**에서** 3호선**으로** 갈아타세요. — Jöngnö 3-ga (samga) bekatida 3-yönalişga öting.
 - 서울역**에서** 공항철도**로** 갈아타요. — Seul vokzalida aeroport poyezdiga ötaman.
 
 ### -아/어야 하다 / 되다 — "...iş kerak"
