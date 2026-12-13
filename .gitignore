@@ -39,3 +39,6 @@ docs/
 
 # Python cache
 __pycache__
+
+# Local resource files
+resource
